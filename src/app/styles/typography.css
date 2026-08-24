@@ -1,0 +1,45 @@
+:root {
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+.type-display-xl {
+  font: 700 clamp(2.75rem, 6vw, 5.75rem)/0.98 var(--font-display);
+  letter-spacing: -0.055em;
+}
+.type-display-lg {
+  font: 700 clamp(2.35rem, 5vw, 4.5rem)/1 var(--font-display);
+  letter-spacing: -0.045em;
+}
+.type-h1 {
+  font: 700 clamp(2.25rem, 4vw, 3.75rem)/1.05 var(--font-display);
+  letter-spacing: -0.04em;
+}
+.type-h2 {
+  font: 700 clamp(1.9rem, 3vw, 2.75rem)/1.1 var(--font-display);
+  letter-spacing: -0.03em;
+}
+.type-h3 {
+  font: 700 clamp(1.4rem, 2vw, 1.875rem)/1.2 var(--font-display);
+  letter-spacing: -0.02em;
+}
+.type-h4 {
+  font: 600 1.25rem/1.3 var(--font-display);
+}
+.type-body-lg {
+  font: 400 clamp(1.125rem, 1.5vw, 1.25rem)/1.6 var(--font-body);
+}
+.type-body {
+  font: 400 1rem/1.6 var(--font-body);
+}
+.type-body-sm {
+  font: 400 0.875rem/1.5 var(--font-body);
+}
+.type-label {
+  font: 700 0.75rem/1.2 var(--font-body);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.type-caption {
+  font: 500 0.75rem/1.4 var(--font-body);
+  letter-spacing: 0.02em;
+}
